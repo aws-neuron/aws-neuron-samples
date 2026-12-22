@@ -1,2 +1,2 @@
 diffusers==0.31.0
-transformers==4.36.2
+transformers==5.25.0
