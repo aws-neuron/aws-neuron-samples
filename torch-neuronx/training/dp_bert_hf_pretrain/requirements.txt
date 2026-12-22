@@ -1,6 +1,6 @@
 graphviz
 tensorboard==2.14
-transformers==4.44.0
+transformers==5.25.0
 evaluate
 pillow
 pytest
