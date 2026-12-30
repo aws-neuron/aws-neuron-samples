@@ -5,5 +5,5 @@ openai
 transformers
 psutil
 botocore
-pyarrow==20.0.0
+pyarrow==26.0.1
 pydantic>2.10
